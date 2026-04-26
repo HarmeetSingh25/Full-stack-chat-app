@@ -1,0 +1,19 @@
+what is jsonwebtoken ?
+
+.select in node.js 
+.lean in node.js
+
+polling method in node.js polling is a technique used to check for updates or new data from a server at regular intervals. In Node.js, you can implement polling using functions like `setInterval` to send requests to the server at specified intervals. The client sends a request to the server, and the server responds with the latest data. This method can be resource-intensive if the polling frequency is too high, as it may lead to unnecessary network traffic and increased server load.
+
+
+long polling  Long polling is a variation of the polling method where the client sends a request to the server and waits for a response. If the server has new data, it responds immediately. If not, it holds the request open until new data is available or a timeout occurs. This allows for real-time updates without the need for constant polling.
+
+WebSockets WebSockets is a communication protocol that provides full-duplex communication channels over a single TCP connection. It allows for real-time, bidirectional communication between the client and server. In Node.js, you can use libraries like `ws` to implement WebSocket communication. This method is more efficient than polling and long polling as it reduces latency and minimizes unnecessary network traffic.
+
+
+
+undestanding the problem 
+break the problem into smaller pieces
+which files and functions  have to be created
+work on the revelant things first
+expand the codebase iteratively
