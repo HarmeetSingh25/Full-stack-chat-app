@@ -46,7 +46,7 @@ const authSlice = createSlice({
         })
         builder.addCase(loginUser.fulfilled, (state, action) => {
             state.loading = false
-            state.user = action.payload
+            state.user = action.payload.user
         })
         builder.addCase(loginUser.rejected, (state, action) => {
             state.loading = false
